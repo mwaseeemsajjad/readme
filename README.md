@@ -24,7 +24,7 @@
 ## 🧑‍💻 About Me
 
 ```yaml
-name: Munib Sajjad
+name: Muhamamd Waseem 
 location: Pakistan 🇵🇰
 role: Full Stack Developer
 portfolio: https://munibportfolio.online/
